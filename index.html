@@ -18,6 +18,11 @@
   header p{color:var(--soft);margin:14px 0 0;max-width:680px}
   h2{font-size:21px;margin:44px 0 12px}
   h3{font-size:17px;margin:26px 0 6px}
+  .giris{font-size:17px;color:var(--ink);margin:6px 0 16px}
+  .ozellik{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+  .oz{border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;background:#fff}
+  .oz b{font-size:16px}
+  .oz span{color:var(--soft);font-size:15px}
   .indir{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
   .kart{border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:6px}
   .kart b{font-size:17px}
@@ -49,13 +54,18 @@
   <p class="not">Sürüm 1.0.0 · Mac'inizin işlemcisini öğrenmek için: Elma menüsü › Bu Mac Hakkında. "Apple M…" yazıyorsa Apple, "Intel" yazıyorsa Intel dosyasını indirin.</p>
 
   <h2>Neler yapar?</h2>
-  <ul>
-    <li>UDF, PDF, Word, TIFF ve fotoğraf biçimindeki gönderme kararını okur; taranmış evrakı Türkçe metin tanıma ile çözer.</li>
-    <li>Taraf bilgilerini, suçu ve dosya numaralarını evraka kendiliğinden yerleştirir.</li>
-    <li>Her taraf için ayrı teklif formu ve davet mektubu hazırlar.</li>
-    <li>Tebligat talebi ve süre uzatım talebini UYAP'a yüklenebilecek UDF biçiminde verir.</li>
-    <li>Evrakları Masaüstü › UZLAŞTIRMA › Uzlaştırma Evrakları klasörüne kaydeder.</li>
-  </ul>
+  <p class="giris">Uzlaştırma dosyasında saatlerinizi alan yazışmaları dakikalara indirin. Gönderme kararını uygulamaya bırakın; tarafları, suçu ve dosya numaralarını sizin yerinize okusun, evraklarınızı resmî düzeninde, eksiksiz ve hazır hâlde önünüze koysun. Siz yalnızca kontrol edip indirin.</p>
+  <div class="ozellik">
+    <div class="oz"><b>Gönderme kararını tek hamlede okur</b><span>UDF, PDF, Word, TIFF ve fotoğraf; hangi biçimde gelirse gelsin. Taranmış ve görüntü hâlindeki evrakları bile Türkçe metin tanıma ile çözer. Fezlekeyi de ekleyerek eksik bilgileri tamamlayabilirsiniz.</span></div>
+    <div class="oz"><b>Bilgileri sizin yerinize doldurur</b><span>Müşteki, mağdur ve şüphelilerin ad soyadı, T.C. kimlik numarası, anne ve baba adı, doğum bilgileri ve adresleri; vekil ve müdafiler; suç, suç tarihi ve yeri; soruşturma ve uzlaştırma numaraları otomatik olarak yerine yerleşir. Tek tek kopyala-yapıştır dönemi biter.</span></div>
+    <div class="oz"><b>Tüm uzlaştırma evrakı tek yerde</b><span>Uzlaşma teklif formu, davet mektubu, tebligat talebi, istinabe, uzlaştırma raporu, olumsuz üst yazı ve süre uzatım talebi. Rapor için standart, ayrı ayrı görüşme, kovuşturma evresi ve resmî örnek form şablonları hazır.</span></div>
+    <div class="oz"><b>Her taraf için ayrı, adıyla kayıtlı dosya</b><span>Teklif formu ve davet mektubu her taraf için ayrı ayrı hazırlanır; dosya adında tarafın adı ve evrak türü yazar. Hangi evrakın kime ait olduğunu aramakla vakit kaybetmezsiniz.</span></div>
+    <div class="oz"><b>Word, PDF ve UYAP'a hazır UDF</b><span>Evraklar Times New Roman 12 punto, resmî yazışma düzeninde, kalın ve altı çizili başlıklarıyla birlikte çıkar. Tebligat talebi ve süre uzatım talebi doğrudan UYAP'a yüklenebilecek UDF biçiminde iner.</span></div>
+    <div class="oz"><b>Tek tıkla bütün dosya</b><span>"Tüm evrakı indir" ile dosyanın bütün evrakı, Uzlaştırma No'yla adlandırılmış ayrı bir klasöre tek seferde kaydedilir. Evraklarınız Masaüstü › UZLAŞTIRMA klasöründe hep düzenli durur.</span></div>
+    <div class="oz"><b>Gözden kaçanı yakalar</b><span>Uzlaştırma numarası eksikse indirmeden önce sizi uyarır. Gönderme kararındaki suçun uzlaşma kapsamındaki suçlar listesinde yer alıp almadığını kontrol eder.</span></div>
+    <div class="oz"><b>Bir kez girin, hep kullanın</b><span>Uzlaştırmacı bilgilerinizi (ad, sicil, telefon, adres, IBAN) yalnızca bir kez yazarsınız; her evraka kendiliğinden eklenir.</span></div>
+    <div class="oz"><b>İnternetsiz ve güvenli</b><span>Uygulama tamamen bilgisayarınızda çalışır, internete bağlanmaz. Tarafların kişisel verileri hiçbir sunucuya gitmez; kayıtlarınız şifrenizle korunur.</span></div>
+  </div>
 
   <h2>Güvenlik</h2>
   <ul>
