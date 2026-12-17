@@ -24,6 +24,9 @@ Mac'inizin işlemcisini öğrenmek için: sol üstteki Elma menüsü › Bu Mac 
    ardından "Yine de çalıştır" düğmesine tıklayın.
    (Uygulama ücretli bir yayıncı sertifikasıyla imzalanmadığı için bu uyarı çıkar.)
 3. Kurulum adımlarını "İleri" ile tamamlayın. Masaüstüne kısayol oluşturulur.
+4. Uygulamayı bundan sonra masaüstündeki "Uzlaştırma Evrak Hazırlama" kısayolundan
+   (ya da Başlat menüsünden) açın. Kurulum dosyasını (.exe) bir daha çalıştırmanız
+   gerekmez; şifreniz, bilgileriniz ve kayıtlı dosyalarınız bilgisayarınızda saklanır.
 
 
 3) MAC'TE KURULUM
