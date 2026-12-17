@@ -46,7 +46,8 @@ Mac'inizin işlemcisini öğrenmek için: sol üstteki Elma menüsü › Bu Mac 
 2. Şifreyi girdikten sonra "Uzlaştırmacı bilgileri" bölümüne kendi adınızı, T.C. kimlik
    numaranızı, sicil numaranızı, telefonunuzu, adresinizi, bankanızı ve IBAN'ınızı yazın.
    Bu bilgiler her evraka kendiliğinden eklenir ve yalnızca sizin bilgisayarınızda,
-   şifrenizle şifrelenmiş olarak saklanır.
+   uygulamanın içinde, şifrenizle şifrelenmiş olarak saklanır. Geliştirici dahil
+   hiç kimseyle paylaşılmaz ve hiçbir yere gönderilmez.
 3. "Başsavcılık" alanına bağlı olduğunuz Cumhuriyet Başsavcılığı'nı yazın.
 
 
@@ -78,3 +79,7 @@ UYAP'a yüklenebilmesi için UDF olarak iner.
 - Kamera, mikrofon, konum gibi izinler kullanılmaz.
 - İndirdiğiniz Word, PDF ve UDF evraklar şifresizdir; bilgisayarınızın kendi
   kullanıcı şifresinin açık olmasına dikkat edin.
+
+
+Geliştiren: Muhammed Emin ÇOĞALAN · İletişim: avemincogalan@gmail.com
+İndirme sayfası: https://memincogalan.github.io/uzlastirma/
