@@ -1,0 +1,80 @@
+UZLAŞTIRMA EVRAK HAZIRLAMA — KURULUM VE KULLANIM REHBERİ
+=========================================================
+
+Bu uygulama gönderme kararını (UDF, PDF, Word, TIFF, fotoğraf) okuyarak teklif formu,
+davet mektubu, tebligat talebi, istinabe, uzlaştırma raporu, üst yazı ve süre uzatım
+talebini hazırlar. İnternet bağlantısı kullanmaz; evraklar ve kişi bilgileri
+bilgisayarınızdan dışarı çıkmaz.
+
+
+1) HANGİ DOSYAYI KURACAĞIM?
+---------------------------
+Windows bilgisayar ........................ Uzlastirma-Evrak-Hazirlama-1.0.0-x64.exe
+Mac (Apple M1/M2/M3/M4 işlemcili) ......... Uzlastirma-Evrak-Hazirlama-1.0.0-arm64.dmg
+Mac (Intel işlemcili, eski modeller) ...... Uzlastirma-Evrak-Hazirlama-1.0.0-x64.dmg
+
+Mac'inizin işlemcisini öğrenmek için: sol üstteki Elma menüsü › Bu Mac Hakkında.
+"Yonga" satırında "Apple M…" yazıyorsa arm64, "İşlemci … Intel" yazıyorsa x64 dosyasını kurun.
+
+
+2) WINDOWS'TA KURULUM
+---------------------
+1. .exe dosyasına çift tıklayın.
+2. "Windows bilgisayarınızı korudu" uyarısı çıkarsa: "Ek bilgi" yazısına,
+   ardından "Yine de çalıştır" düğmesine tıklayın.
+   (Uygulama ücretli bir yayıncı sertifikasıyla imzalanmadığı için bu uyarı çıkar.)
+3. Kurulum adımlarını "İleri" ile tamamlayın. Masaüstüne kısayol oluşturulur.
+
+
+3) MAC'TE KURULUM
+-----------------
+1. .dmg dosyasına çift tıklayın.
+2. Açılan pencerede uygulama simgesini "Applications" (Uygulamalar) klasörüne sürükleyin.
+3. Uygulamayı ilk kez açarken "açılamıyor / Apple denetleyemiyor" uyarısı çıkarsa:
+   - Uyarıyı "Bitti" ile kapatın.
+   - Sistem Ayarları › Gizlilik ve Güvenlik bölümüne gidin.
+   - Aşağıda uygulamanın adının yanındaki "Yine de Aç" düğmesine tıklayın ve onaylayın.
+   Bu işlem yalnızca ilk açılışta bir kez yapılır.
+4. Uygulama Masaüstü'ne erişim izni isterse "İzin Ver" deyin
+   (evraklar Masaüstü'ne kaydedilir).
+
+
+4) İLK AÇILIŞ: ŞİFRE VE BİLGİLERİNİZ
+------------------------------------
+1. Uygulama ilk açılışta sizden bir şifre belirlemenizi ister (en az 6 karakter).
+   Uygulama her açılışta bu şifreyi sorar. 15 dakika işlem yapılmazsa kendini kilitler.
+2. Şifreyi girdikten sonra "Uzlaştırmacı bilgileri" bölümüne kendi adınızı, T.C. kimlik
+   numaranızı, sicil numaranızı, telefonunuzu, adresinizi, bankanızı ve IBAN'ınızı yazın.
+   Bu bilgiler her evraka kendiliğinden eklenir ve yalnızca sizin bilgisayarınızda,
+   şifrenizle şifrelenmiş olarak saklanır.
+3. "Başsavcılık" alanına bağlı olduğunuz Cumhuriyet Başsavcılığı'nı yazın.
+
+
+5) ŞİFRE İŞLEMLERİ
+------------------
+- Şifreyi değiştirmek: ekrandaki "Şifreyi değiştir" düğmesi.
+- Uygulamayı hemen kilitlemek: "Kilitle" düğmesi.
+- Şifremi unuttum: şifre ekranındaki "Şifremi unuttum" düğmesi. Kayıtlar şifreyle
+  şifrelendiği için eski şifre olmadan açılamaz. Bu düğme uygulamadaki kayıtları
+  (açık dosya ve uzlaştırmacı bilgileri) silip yeni şifre belirlemenizi sağlar.
+  Daha önce indirdiğiniz evraklar SİLİNMEZ. Uzlaştırmacı bilgilerinizi yeniden girersiniz.
+- 5 kez yanlış şifre girilirse uygulama bir süre yeni denemeye izin vermez.
+
+
+6) EVRAKLAR NEREYE KAYDEDİLİR?
+------------------------------
+Masaüstü › UZLAŞTIRMA › Uzlaştırma Evrakları
+
+Masaüstünde UZLAŞTIRMA klasörü yoksa uygulama ilk açılışta kendisi oluşturur.
+"Tüm evrakı indir" ile indirilen evraklar, bu klasörün içinde Uzlaştırma No'yla
+adlandırılmış bir alt klasöre kaydedilir. Tebligat talebi ve süre uzatım talebi
+UYAP'a yüklenebilmesi için UDF olarak iner.
+
+
+7) GÜVENLİK
+-----------
+- Uygulama internete hiç bağlanmaz; evraklar hiçbir sunucuya gönderilmez.
+- Kayıtlı bilgiler bilgisayarda AES-256 ile şifrelenmiş olarak saklanır.
+- Kamera, mikrofon, konum gibi izinler kullanılmaz.
+- İndirdiğiniz Word, PDF ve UDF evraklar şifresizdir; bilgisayarınızın kendi
+  kullanıcı şifresinin açık olmasına dikkat edin.
