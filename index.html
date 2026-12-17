@@ -17,6 +17,7 @@
   h1{font-size:30px;line-height:1.2;margin:0}
   header p{color:var(--soft);margin:14px 0 0;max-width:680px}
   h2{font-size:21px;margin:44px 0 12px}
+  h3{font-size:17px;margin:26px 0 6px}
   .indir{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
   .kart{border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:6px}
   .kart b{font-size:17px}
@@ -64,23 +65,61 @@
     <li>Her uzlaştırmacı kendi adını, sicil numarasını ve iletişim bilgilerini kendisi girer; uygulamada başka kimsenin bilgisi bulunmaz.</li>
   </ul>
 
-  <h2>Kurulum</h2>
-  <details open><summary>Windows</summary>
+  <h2>Adım adım kurulum ve ilk kullanım</h2>
+  <p>Aşağıdaki adımları sırasıyla izleyin. Kurulum birkaç dakika sürer ve yalnızca bir kez yapılır.</p>
+
+  <h3>1. Bilgisayarınıza uygun dosyayı indirin</h3>
+  <ul>
+    <li><b>Windows</b> kullanıyorsanız yukarıdaki <b>Windows için indir</b> düğmesine basın.</li>
+    <li><b>Mac</b> kullanıyorsanız önce işlemcinizi öğrenin: ekranın sol üstündeki <b>Elma menüsü › Bu Mac Hakkında</b>. "Yonga" satırında <b>Apple M1, M2, M3 veya M4</b> yazıyorsa <b>Mac (Apple) için indir</b>; "İşlemci" satırında <b>Intel</b> yazıyorsa <b>Mac (Intel) için indir</b> düğmesine basın.</li>
+    <li>Dosya 85–110 MB büyüklüğündedir; internet hızınıza göre birkaç dakika sürebilir. İnen dosya <b>İndirilenler</b> klasörüne kaydedilir.</li>
+  </ul>
+
+  <h3>2. Kurun</h3>
+  <details open><summary>Windows'ta kurulum</summary>
     <ol>
-      <li>İndirdiğiniz <b>.exe</b> dosyasına çift tıklayın.</li>
-      <li>"Windows bilgisayarınızı korudu" uyarısı çıkarsa <b>Ek bilgi</b>'ye, ardından <b>Yine de çalıştır</b>'a tıklayın.</li>
-      <li>Kurulumu <b>İleri</b> ile tamamlayın. Masaüstüne kısayol eklenir.</li>
+      <li>İndirilenler klasöründeki <b>Uzlastirma-Evrak-Hazirlama-1.0.0-x64.exe</b> dosyasına çift tıklayın.</li>
+      <li>Mavi bir <b>"Windows bilgisayarınızı korudu"</b> penceresi çıkarsa pencerede <b>Ek bilgi</b> yazısına, ardından beliren <b>Yine de çalıştır</b> düğmesine tıklayın.</li>
+      <li>"Bu uygulamanın cihazınızda değişiklik yapmasına izin vermek istiyor musunuz?" sorusu gelirse <b>Evet</b> deyin.</li>
+      <li>Kurulum penceresinde <b>İleri</b> düğmeleriyle ilerleyin ve <b>Yükle</b>'ye basın. Kurulum bitince <b>Son</b>'a basın.</li>
+      <li>Masaüstünüzde <b>Uzlaştırma Evrak Hazırlama</b> kısayolu oluşur. Uygulamayı bundan sonra bu simgeyle açarsınız.</li>
     </ol>
   </details>
-  <details open><summary>Mac</summary>
+  <details open><summary>Mac'te kurulum</summary>
     <ol>
-      <li>İndirdiğiniz <b>.dmg</b> dosyasına çift tıklayın.</li>
-      <li>Uygulama simgesini <b>Applications</b> (Uygulamalar) klasörüne sürükleyin.</li>
-      <li>İlk açılışta "açılamıyor" uyarısı çıkarsa uyarıyı kapatın; <b>Sistem Ayarları › Gizlilik ve Güvenlik</b> bölümünde uygulamanın yanındaki <b>Yine de Aç</b> düğmesine tıklayın.</li>
-      <li>Masaüstü erişim izni sorulursa <b>İzin Ver</b> deyin.</li>
+      <li>İndirilenler klasöründeki <b>.dmg</b> dosyasına çift tıklayın. Bir pencere açılır.</li>
+      <li>Penceredeki uygulama simgesini tutup yanındaki <b>Applications</b> (Uygulamalar) klasörünün üzerine sürükleyip bırakın.</li>
+      <li><b>Uygulamalar</b> klasörünü açıp <b>Uzlastirma Evrak Hazirlama</b> simgesine çift tıklayın.</li>
+      <li><b>"…açılamıyor" / "Apple denetleyemiyor"</b> uyarısı çıkarsa <b>Bitti</b>'ye basarak kapatın. Sonra <b>Elma menüsü › Sistem Ayarları › Gizlilik ve Güvenlik</b> bölümüne gidin, sayfayı aşağı kaydırın ve uygulamanın adının yanındaki <b>Yine de Aç</b> düğmesine basın. Mac şifrenizi veya Touch ID'nizi isteyebilir; ardından tekrar <b>Aç</b> deyin.</li>
+      <li>Uygulama Masaüstü klasörünüze erişmek için izin isterse <b>İzin Ver</b> deyin. Evraklar Masaüstüne kaydedildiği için bu izin gereklidir.</li>
     </ol>
   </details>
-  <div class="uyari">Bu uyarılar, uygulama ücretli bir yayıncı sertifikasıyla imzalanmadığı için çıkar ve yalnızca ilk açılışta bir kez görülür.</div>
+  <div class="uyari">Bu uyarılar, uygulama ücretli bir yayıncı sertifikasıyla imzalanmadığı için çıkar ve yalnızca ilk açılışta bir kez görülür. Uygulamayı yalnızca bu sayfadan indirin.</div>
+
+  <h3>3. İlk açılışta şifrenizi belirleyin</h3>
+  <ol>
+    <li>Uygulama ilk açıldığında <b>"Şifre belirleyin"</b> ekranı gelir.</li>
+    <li>En az 6 karakterlik bir şifre yazın, aynı şifreyi ikinci kutuya tekrar yazın ve <b>Kaydet</b>'e basın.</li>
+    <li>Bu şifreyi unutmayacağınız bir yere not edin. Uygulama her açılışta ve 15 dakika işlem yapılmadığında bu şifreyi sorar.</li>
+  </ol>
+
+  <h3>4. Kendi bilgilerinizi girin</h3>
+  <ol>
+    <li>Şifreden sonra <b>Uzlaştırmacı bilgileri</b> bölümü açılır.</li>
+    <li>Adınızı soyadınızı, T.C. kimlik numaranızı, sicil numaranızı, telefonunuzu, adresinizi, bankanızı ve IBAN'ınızı yazın. Bu bilgiler bir kez girilir ve her evraka kendiliğinden eklenir.</li>
+    <li><b>Başsavcılık</b> alanına bağlı olduğunuz Cumhuriyet Başsavcılığı'nı yazın (örneğin "İstanbul Anadolu Cumhuriyet Başsavcılığı").</li>
+  </ol>
+
+  <h3>5. İlk evrakınızı hazırlayın</h3>
+  <ol>
+    <li>UYAP'tan indirdiğiniz <b>gönderme kararını</b> (UDF, PDF, Word veya taranmış görüntü) uygulamadaki <b>"Gönderme kararını buraya bırakın"</b> alanına sürükleyin ya da <b>Gönderme kararı seç</b> düğmesiyle seçin.</li>
+    <li>Uygulama taraf bilgilerini, suçu ve dosya numaralarını kendiliğinden doldurur. Eksik veya hatalı alan varsa elle düzeltin; Uzlaştırma No eksikse uygulama sizi uyarır.</li>
+    <li>Üstteki sekmelerden istediğiniz evrakı seçin (teklif formu, davet mektubu, tebligat talebi, rapor vb.) ve önizlemeyi kontrol edin.</li>
+    <li><b>Word (.docx)</b>, <b>PDF</b> veya <b>UDF (UYAP)</b> düğmesine basarak indirin. Teklif formu ve davet mektubu her taraf için ayrı dosya olarak iner.</li>
+  </ol>
+
+  <h3>6. Evraklarınızı bulun</h3>
+  <p>Evraklar <b>Masaüstü › UZLAŞTIRMA › Uzlaştırma Evrakları</b> klasörüne kaydedilir. Klasör yoksa uygulama kendisi oluşturur. <b>Tüm evrakı indir</b> ile indirilenler, Uzlaştırma No'yla adlandırılmış bir alt klasöre konur. Tebligat talebi ve süre uzatım talebi UYAP'a yüklenebilmesi için UDF olarak iner.</p>
 
   <h2>Sık sorulanlar</h2>
   <details><summary>Şifremi unuttum, ne yapmalıyım?</summary>
