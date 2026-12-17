@@ -51,13 +51,26 @@ Mac'inizin işlemcisini öğrenmek için: sol üstteki Elma menüsü › Bu Mac 
 3. "Başsavcılık" alanına bağlı olduğunuz Cumhuriyet Başsavcılığı'nı yazın.
 
 
+   EVRAK YÜKLEME VE KAYITLI DOSYALAR
+   - Gönderme kararını ve varsa ifade tutanağı, tensip zaptı gibi evrakı birlikte
+     "Gönderme kararını ve diğer evrakı buraya bırakın" alanına bırakın ya da
+     "Evrak seç" ile seçin. Sonradan gelen evrak için "Mevcut dosyaya evrak ekle".
+   - Suç ve taraflar her zaman gönderme kararından alınır. Adres, T.C. kimlik no,
+     anne-baba adı, doğum bilgisi, telefon gibi eksikler diğer evraktan doldurulur.
+   - Evraklar arasında farklı bilgi varsa "Evraklar arasında farklı bilgiler"
+     tablosunda gösterilir; doğru olanı "Bunu kullan" ile seçersiniz.
+   - Her dosya kendiliğinden, şifreli olarak kaydedilir. Daha sonra "Kayıtlı dosyalar"
+     bölümünden numara, isim veya suçla arayıp "Aç" ile evrakı yeniden yüklemeden
+     kullanırsınız. İstemediğiniz kaydı "Sil" ile kaldırabilirsiniz.
+
+
 5) ŞİFRE İŞLEMLERİ
 ------------------
 - Şifreyi değiştirmek: ekrandaki "Şifreyi değiştir" düğmesi.
 - Uygulamayı hemen kilitlemek: "Kilitle" düğmesi.
 - Şifremi unuttum: şifre ekranındaki "Şifremi unuttum" düğmesi. Kayıtlar şifreyle
   şifrelendiği için eski şifre olmadan açılamaz. Bu düğme uygulamadaki kayıtları
-  (açık dosya ve uzlaştırmacı bilgileri) silip yeni şifre belirlemenizi sağlar.
+  (kayıtlı dosyalar ve uzlaştırmacı bilgileri) silip yeni şifre belirlemenizi sağlar.
   Daha önce indirdiğiniz evraklar SİLİNMEZ. Uzlaştırmacı bilgilerinizi yeniden girersiniz.
 - 5 kez yanlış şifre girilirse uygulama bir süre yeni denemeye izin vermez.
 

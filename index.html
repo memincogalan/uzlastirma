@@ -56,7 +56,9 @@
   <h2>Neler yapar?</h2>
   <p class="giris">Uzlaştırma dosyasında saatlerinizi alan yazışmaları dakikalara indirin. Gönderme kararını uygulamaya bırakın; tarafları, suçu ve dosya numaralarını sizin yerinize okusun, evraklarınızı resmî düzeninde, eksiksiz ve hazır hâlde önünüze koysun. Siz yalnızca kontrol edip indirin.</p>
   <div class="ozellik">
-    <div class="oz"><b>Gönderme kararını tek hamlede okur</b><span>UDF, PDF, Word, TIFF ve fotoğraf; hangi biçimde gelirse gelsin. Taranmış ve görüntü hâlindeki evrakları bile Türkçe metin tanıma ile çözer. Fezlekeyi de ekleyerek eksik bilgileri tamamlayabilirsiniz.</span></div>
+    <div class="oz"><b>Gönderme kararını tek hamlede okur</b><span>UDF, PDF, Word, TIFF ve fotoğraf; hangi biçimde gelirse gelsin. Taranmış ve görüntü hâlindeki evrakları bile Türkçe metin tanıma ile çözer.</span></div>
+    <div class="oz"><b>Birden çok evrakı karşılaştırır, eksikleri tamamlar</b><span>Gönderme kararını ifade tutanağı, tensip zaptı gibi evraklarla birlikte bırakın. Suç ve taraflar her zaman gönderme kararından alınır; adres, T.C. kimlik numarası, anne ve baba adı, doğum bilgisi ve telefon gibi eksikler diğer evraklardan doldurulur. Evraklar arasında farklı bilgi varsa ayrıca gösterilir, karar sizde kalır.</span></div>
+    <div class="oz"><b>Dosyalarınız kayıtlı, evrakı bir daha yüklemezsiniz</b><span>Hazırladığınız her dosya bilgileriyle birlikte kendiliğinden kaydedilir. Aylar sonra rapor ya da süre uzatım için evrakı yeniden yüklemeden, "Kayıtlı dosyalar" listesinden numarayla veya isimle arayıp açarsınız. Aynı kişi yeni bir dosyada geçerse eksik bilgileri önceki dosyalardan tamamlanır.</span></div>
     <div class="oz"><b>Bilgileri sizin yerinize doldurur</b><span>Müşteki, mağdur ve şüphelilerin ad soyadı, T.C. kimlik numarası, anne ve baba adı, doğum bilgileri ve adresleri; vekil ve müdafiler; suç, suç tarihi ve yeri; soruşturma ve uzlaştırma numaraları otomatik olarak yerine yerleşir. Tek tek kopyala-yapıştır dönemi biter.</span></div>
     <div class="oz"><b>Tüm uzlaştırma evrakı tek yerde</b><span>Uzlaşma teklif formu, davet mektubu, tebligat talebi, istinabe, uzlaştırma raporu, olumsuz üst yazı ve süre uzatım talebi. Rapor için standart, ayrı ayrı görüşme, kovuşturma evresi ve resmî örnek form şablonları hazır.</span></div>
     <div class="oz"><b>Her taraf için ayrı, adıyla kayıtlı dosya</b><span>Teklif formu ve davet mektubu her taraf için ayrı ayrı hazırlanır; dosya adında tarafın adı ve evrak türü yazar. Hangi evrakın kime ait olduğunu aramakla vakit kaybetmezsiniz.</span></div>
@@ -124,8 +126,9 @@
 
   <h3>5. İlk evrakınızı hazırlayın</h3>
   <ol>
-    <li>UYAP'tan indirdiğiniz <b>gönderme kararını</b> (UDF, PDF, Word veya taranmış görüntü) uygulamadaki <b>"Gönderme kararını buraya bırakın"</b> alanına sürükleyin ya da <b>Gönderme kararı seç</b> düğmesiyle seçin.</li>
-    <li>Uygulama taraf bilgilerini, suçu ve dosya numaralarını kendiliğinden doldurur. Eksik veya hatalı alan varsa elle düzeltin; Uzlaştırma No eksikse uygulama sizi uyarır.</li>
+    <li>UYAP'tan indirdiğiniz <b>gönderme kararını</b> (UDF, PDF, Word veya taranmış görüntü) ve varsa <b>ifade tutanağı, tensip zaptı</b> gibi diğer evrakı birlikte, uygulamadaki <b>"Gönderme kararını ve diğer evrakı buraya bırakın"</b> alanına sürükleyin ya da <b>Evrak seç</b> düğmesiyle seçin. Sonradan gelen evrakı <b>Mevcut dosyaya evrak ekle</b> ile ekleyebilirsiniz.</li>
+    <li>Uygulama suçu, tarafları ve dosya numaralarını gönderme kararından; adres, T.C. kimlik no, anne-baba adı gibi eksikleri diğer evraktan doldurur. Evraklar arasında farklı bilgi varsa "Evraklar arasında farklı bilgiler" tablosunda gösterir; doğru olanı "Bunu kullan" ile seçersiniz. Eksik veya hatalı alanı elle de düzeltebilirsiniz; Uzlaştırma No eksikse uygulama sizi uyarır.</li>
+    <li>Dosya kendiliğinden kaydedilir. Daha sonra <b>Kayıtlı dosyalar</b> bölümünden numara, isim veya suçla arayıp <b>Aç</b> ile evrakı yeniden yüklemeden kullanırsınız.</li>
     <li>Üstteki sekmelerden istediğiniz evrakı seçin (teklif formu, davet mektubu, tebligat talebi, rapor vb.) ve önizlemeyi kontrol edin.</li>
     <li><b>Word (.docx)</b>, <b>PDF</b> veya <b>UDF (UYAP)</b> düğmesine basarak indirin. Teklif formu ve davet mektubu her taraf için ayrı dosya olarak iner.</li>
   </ol>
@@ -149,9 +152,9 @@
   <details><summary>İndirdiğim dosyanın değiştirilmediğini nasıl anlarım?</summary>
     <p>Uygulamayı yalnızca bu sayfadan indirin. Dosyanın SHA-256 değeri aşağıdakiyle aynı olmalıdır (Windows'ta PowerShell: <code>Get-FileHash dosya</code>, Mac'te Terminal: <code>shasum -a 256 dosya</code>).</p>
     <ul style="font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;word-break:break-all">
-      <li>Windows (.exe): b82d2dd501dc2f459b85a4dfdc152f514535f5d2fa257df5f72710e49c303e33</li>
-      <li>Mac Apple (arm64.dmg): 4a36b5a2bdd87dfb0f02577ab1d62bdeb902865e7a9b638453241a66494d5f9a</li>
-      <li>Mac Intel (x64.dmg): 55d4546d09cf4d9f12fd6e00fbfbeea833695bc4c4e0e5011ba872dc482aca30</li>
+      <li>Windows (.exe): 18dcdea02ad5d1e86af6b203fe800c1b5c510685d523fdaaa19bf2b58f2d51d1</li>
+      <li>Mac Apple (arm64.dmg): fcc103c0eacbd73b8fa05d53102dbba00689c4281d690629d666af2e5b2b1c8a</li>
+      <li>Mac Intel (x64.dmg): bbb6c78e3173513b42e0957f19f39b49fdaef62a98989038ab39173455b011e2</li>
     </ul>
   </details>
 </main>
