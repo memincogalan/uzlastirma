@@ -1,5 +1,5 @@
 {
   "surum": "1.0.0",
-  "tarih": "2026-12-18",
-  "not": "Yeni görünüm, süre takibi, ödemeler ve aylık özet, fezleke ve RAR/ZIP okuma, önizlemede düzeltme."
+  "tarih": "2026-12-20",
+  "not": "Görevlendirme tutanağından uzlaştırma numarası ve tarih okunuyor, evrak eklerken dosya seçiliyor, tebligat ve teklif formunda kişi seçimi kolaylaştı, kullanıcı sözleşmesi ve aydınlatma metni eklendi, yeni sürümler açılışta kendiliğinden bildiriliyor."
 }

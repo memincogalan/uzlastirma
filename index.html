@@ -71,12 +71,12 @@
     <div class="oz"><b>Tek tıkla bütün dosya</b><span>"Tüm evrakı indir" ile dosyanın bütün evrakı, Uzlaştırma No'yla adlandırılmış ayrı bir klasöre tek seferde kaydedilir. Evraklarınız Masaüstü › UZLAŞTIRMA klasöründe hep düzenli durur.</span></div>
     <div class="oz"><b>Gözden kaçanı yakalar</b><span>Uzlaştırma numarası eksikse indirmeden önce sizi uyarır. Gönderme kararındaki suçun uzlaşma kapsamındaki suçlar listesinde yer alıp almadığını kontrol eder.</span></div>
     <div class="oz"><b>Bir kez girin, hep kullanın</b><span>Uzlaştırmacı bilgilerinizi (ad, sicil, telefon, adres, IBAN) yalnızca bir kez yazarsınız; her evraka kendiliğinden eklenir.</span></div>
-    <div class="oz"><b>İnternetsiz ve güvenli</b><span>Uygulama tamamen bilgisayarınızda çalışır, internete bağlanmaz. Tarafların kişisel verileri hiçbir sunucuya gitmez; kayıtlarınız şifrenizle korunur.</span></div>
+    <div class="oz"><b>İnternetsiz ve güvenli</b><span>Uygulama tamamen bilgisayarınızda çalışır; internete yalnızca yeni sürüm olup olmadığına bakmak için bağlanır. Tarafların kişisel verileri hiçbir sunucuya gitmez; kayıtlarınız şifrenizle korunur.</span></div>
   </div>
 
   <h2>Güvenlik</h2>
   <ul>
-    <li>Uygulama kendiliğinden internete bağlanmaz; evraklar ve kişi bilgileri hiçbir sunucuya gönderilmez. Yalnızca siz <b>Güncellemeleri denetle</b>'ye bastığınızda bu sayfadaki sürüm bilgisi okunur.</li>
+    <li>Evraklar ve kişi bilgileri hiçbir sunucuya gönderilmez. Uygulama yalnızca, açıldığında günde en çok bir kez ve siz <b>Güncellemeleri denetle</b>'ye bastığınızda bu sayfadaki sürüm bilgisini okur; yeni sürüm varsa size bildirir. Bu denetimi Ayarlar'dan kapatabilirsiniz.</li>
     <li>Her kullanıcı ilk açılışta kendi şifresini belirler; uygulama her açılışta ve 15 dakika işlem yapılmadığında şifre sorar.</li>
     <li>Kayıtlı bilgiler bilgisayarınızda AES-256 ile şifrelenmiş olarak saklanır.</li>
     <li>Her uzlaştırmacı kendi adını, sicil numarasını ve iletişim bilgilerini kendisi girer; uygulamada başka kimsenin bilgisi bulunmaz.</li>
@@ -165,17 +165,17 @@
     <p>Masaüstü › UZLAŞTIRMA › Uzlaştırma Evrakları klasörüne. Klasör yoksa uygulama kendisi oluşturur. "Tüm evrakı indir" ile indirilenler Uzlaştırma No'yla adlandırılmış bir alt klasöre konur.</p>
   </details>
   <details><summary>İnternet bağlantısı gerekir mi?</summary>
-    <p>Hayır. Uygulama tamamen bilgisayarınızda çalışır. İnternet yalnızca, isterseniz <b>Ayarlar › Güncellemeleri denetle</b> (ya da Yardım menüsü) ile yeni sürüm olup olmadığına bakmak için kullanılır; bu sırada hiçbir bilginiz gönderilmez.</p>
+    <p>Hayır. Uygulama tamamen bilgisayarınızda çalışır. İnternet yalnızca yeni sürüm olup olmadığına bakmak için kullanılır: uygulama açıldığında günde en çok bir kez kendiliğinden, ayrıca isterseniz <b>Ayarlar › Güncellemeleri denetle</b> (ya da Yardım menüsü) ile. Bu sırada hiçbir bilginiz gönderilmez; kendiliğinden denetimi Ayarlar'dan kapatabilirsiniz.</p>
   </details>
   <details><summary>Yeni sürümü nasıl kurarım? Kayıtlarım silinir mi?</summary>
-    <p>Ayarlar › <b>Güncellemeleri denetle</b>'ye basın. Yeni sürüm varsa bu sayfadan yeni kurulum dosyasını indirip eskisinin üzerine kurun. Şifreniz, uzlaştırmacı bilgileriniz ve kayıtlı dosyalarınız silinmez.</p>
+    <p>Yeni sürüm çıktığında uygulama açılışta size bildirir; dilerseniz Ayarlar › <b>Güncellemeleri denetle</b>'ye de basabilirsiniz. Yeni sürüm varsa bu sayfadan yeni kurulum dosyasını indirip eskisinin üzerine kurun. Şifreniz, uzlaştırmacı bilgileriniz ve kayıtlı dosyalarınız silinmez.</p>
   </details>
   <details><summary>İndirdiğim dosyanın değiştirilmediğini nasıl anlarım?</summary>
     <p>Uygulamayı yalnızca bu sayfadan indirin. Dosyanın SHA-256 değeri aşağıdakiyle aynı olmalıdır (Windows'ta PowerShell: <code>Get-FileHash dosya</code>, Mac'te Terminal: <code>shasum -a 256 dosya</code>).</p>
     <ul style="font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;word-break:break-all">
-      <li>Windows (.exe): b501a79fdbed078df16991c57d70c8221084f5aef79e8cb872c0c063479efcd6</li>
-      <li>Mac Apple (arm64.dmg): 3c43b17617db67b3377eb86506b6c9bf3138411c14f8971016bf82c99926d45f</li>
-      <li>Mac Intel (x64.dmg): abcb76e4edb3d421e45c49ed14daf3b7872cc648dea2077de6ef953ab450538e</li>
+      <li>Windows (.exe): 9b2062966b540c3e3c61e864713f5761a153eeaf1c1829e6c62fc6d77ce24c5d</li>
+      <li>Mac Apple (arm64.dmg): 1708cba1fcd7719c97c8ba7396b54a8fdd0d15c59014ec88a9eb28744fb55935</li>
+      <li>Mac Intel (x64.dmg): 3566972ba3dbb24df0fe38af9ee6ce644aede0263d2047d99b9e95ef32ce441c</li>
     </ul>
   </details>
 </main>
