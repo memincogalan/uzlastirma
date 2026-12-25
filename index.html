@@ -47,7 +47,7 @@
 <main class="w">
   <h2>İndir</h2>
   <div class="indir">
-    <div class="kart"><b>Windows</b><small>Windows 10 ve 11 (64 bit)</small><small><a href="https://github.com/memincogalan/uzlastirma/releases/download/v1.0.2/Uzlastirma-Evrak-Hazirlama-1.0.2-Windows7-x64.exe">Windows 7 / 8 (64 bit) sürümü</a></small><a class="btn" href="https://github.com/memincogalan/uzlastirma/releases/download/v1.0.2/Uzlastirma-Evrak-Hazirlama-1.0.2-x64.exe">Windows için indir</a></div>
+    <div class="kart"><b>Windows</b><small>Windows 10 ve 11 (64 bit)</small><small><a href="https://github.com/memincogalan/uzlastirma/releases/download/v1.0.2/Uzlastirma-Evrak-Hazirlama-1.0.2-Windows7-x64.exe">Windows 7 / 8 (64 bit) sürümü</a></small><small>Microsoft Store açılmıyorsa <a href="https://github.com/memincogalan/uzlastirma/releases/download/v1.0.2/Uzlastirma-Evrak-Hazirlama-1.0.2-x64.exe">kurulum dosyası (.exe)</a></small><a class="btn" href="https://apps.microsoft.com/detail/9MV33PW60D82?hl=tr-tr&amp;gl=TR" target="_blank" rel="noopener">Windows için indir</a></div>
     <div class="kart"><b>Mac — Apple işlemci</b><small>M1, M2, M3, M4 işlemcili Mac'ler (macOS 13 ve üzeri)</small><a class="btn" href="https://github.com/memincogalan/uzlastirma/releases/download/v1.0.2/Uzlastirma-Evrak-Hazirlama-1.0.2-arm64.dmg">Mac (Apple) için indir</a></div>
     <div class="kart"><b>Mac — Intel işlemci</b><small>Intel işlemcili eski Mac'ler (macOS 13 ve üzeri)</small><a class="btn" href="https://github.com/memincogalan/uzlastirma/releases/download/v1.0.2/Uzlastirma-Evrak-Hazirlama-1.0.2-x64.dmg">Mac (Intel) için indir</a></div>
   </div>
@@ -88,13 +88,21 @@
 
   <h3>1. Bilgisayarınıza uygun dosyayı indirin</h3>
   <ul>
-    <li><b>Windows</b> kullanıyorsanız yukarıdaki <b>Windows için indir</b> düğmesine basın.</li>
+    <li><b>Windows</b> kullanıyorsanız yukarıdaki <b>Windows için indir</b> düğmesine basın; uygulamanın <b>Microsoft Store</b> sayfası açılır. Windows 7 / 8 için karttaki ayrı bağlantıyı kullanın.</li>
     <li><b>Mac</b> kullanıyorsanız önce işlemcinizi öğrenin: ekranın sol üstündeki <b>Elma menüsü › Bu Mac Hakkında</b>. "Yonga" satırında <b>Apple M1, M2, M3 veya M4</b> yazıyorsa <b>Mac (Apple) için indir</b>; "İşlemci" satırında <b>Intel</b> yazıyorsa <b>Mac (Intel) için indir</b> düğmesine basın.</li>
-    <li>Dosya 85–110 MB büyüklüğündedir; internet hızınıza göre birkaç dakika sürebilir. İnen dosya <b>İndirilenler</b> klasörüne kaydedilir.</li>
+    <li>Mac ve .exe kurulum dosyaları 85–110 MB büyüklüğündedir; internet hızınıza göre birkaç dakika sürebilir. İnen dosya <b>İndirilenler</b> klasörüne kaydedilir.</li>
   </ul>
 
   <h3>2. Kurun</h3>
-  <details open><summary>Windows'ta kurulum</summary>
+  <details open><summary>Windows 10 / 11'de kurulum (Microsoft Store)</summary>
+    <ol>
+      <li><b>Windows için indir</b> düğmesine basın. Açılan Microsoft Store sayfasında <b>İndir</b> (ya da <b>Al</b> / <b>Yükle</b>) düğmesine basın; tarayıcı Microsoft Store'u açmak için izin isterse izin verin.</li>
+      <li>Kurulum bitince <b>Aç</b>'a basın. Uygulama Başlat menüsünde <b>Uzlaştırma Evrak Hazırlama</b> adıyla yer alır.</li>
+    </ol>
+    <p>Store'dan kurulan uygulama Microsoft'un denetiminden geçmiştir ve yeni sürümler Store üzerinden gelir. Uygulamayı daha önce .exe dosyasıyla kurduysanız Store sürümünü ayrıca kurmayın; aşağıdaki .exe dosyasını eskisinin üzerine kurarak güncelleyin.</p>
+  </details>
+  <details><summary>Windows'ta kurulum dosyasıyla (.exe) kurulum</summary>
+    <p>Bilgisayarınızda Microsoft Store kapalıysa <a href="https://github.com/memincogalan/uzlastirma/releases/download/v1.0.2/Uzlastirma-Evrak-Hazirlama-1.0.2-x64.exe">kurulum dosyasını</a> indirin.</p>
     <ol>
       <li>İndirilenler klasöründeki <b>Uzlastirma-Evrak-Hazirlama-1.0.2-x64.exe</b> dosyasına çift tıklayın.</li>
       <li>Mavi bir <b>"Windows bilgisayarınızı korudu"</b> penceresi çıkarsa pencerede <b>Ek bilgi</b> yazısına, ardından beliren <b>Yine de çalıştır</b> düğmesine tıklayın.</li>
@@ -123,9 +131,9 @@
       <li><b>Kapalı</b>'yı seçin ve gelen soruya <b>Evet</b> deyin.</li>
       <li>Kurulum dosyasını yeniden çalıştırıp uygulamayı kurun.</li>
     </ol>
-    <p>Not: Akıllı Uygulama Denetimi bilgisayardaki <b>tüm</b> uygulamalar için korumadır; kapatınca bu koruma tüm bilgisayar için kalkar (Microsoft Defender antivirüsü çalışmaya devam eder). Güncel Windows sürümlerinde aynı yerden yeniden açılabilir; ancak yeniden açarsanız imzasız uygulamalar, bu uygulama da dahil, yine engellenebilir. Bu konuda kalıcı çözüm, uygulamanın Microsoft Store üzerinden dağıtılmasıdır. İş bilgisayarınızda bu ayarı değiştirme yetkiniz yoksa bilgi işlem biriminize danışın.</p>
+    <p>Not: Akıllı Uygulama Denetimi bilgisayardaki <b>tüm</b> uygulamalar için korumadır; kapatınca bu koruma tüm bilgisayar için kalkar (Microsoft Defender antivirüsü çalışmaya devam eder). Güncel Windows sürümlerinde aynı yerden yeniden açılabilir; ancak yeniden açarsanız imzasız uygulamalar, bu uygulama da dahil, yine engellenebilir. Bu ayarı değiştirmek yerine uygulamayı Microsoft Store'dan kurmanızı öneririz; Store sürümü engellenmez. İş bilgisayarınızda bu ayarı değiştirme yetkiniz yoksa bilgi işlem biriminize danışın.</p>
   </details>
-  <div class="uyari">Bu uyarılar, uygulama ücretli bir yayıncı sertifikasıyla imzalanmadığı için çıkar ve yalnızca ilk açılışta bir kez görülür. Uygulamayı yalnızca bu sayfadan indirin.</div>
+  <div class="uyari">Bu uyarılar Microsoft Store'dan kurulumda çıkmaz; Mac ve .exe kurulum dosyalarında, uygulama ücretli bir yayıncı sertifikasıyla imzalanmadığı için çıkar ve yalnızca ilk açılışta bir kez görülür. Uygulamayı yalnızca bu sayfadan veya Microsoft Store'dan indirin.</div>
 
   <h3>3. İlk açılışta şifrenizi belirleyin</h3>
   <ol>
@@ -170,10 +178,10 @@
     <p>Hayır. Uygulama tamamen bilgisayarınızda çalışır. İnternet yalnızca yeni sürüm olup olmadığına bakmak için kullanılır: uygulama açıldığında günde en çok bir kez kendiliğinden, ayrıca isterseniz <b>Ayarlar › Güncellemeleri denetle</b> (ya da Yardım menüsü) ile. Bu sırada hiçbir bilginiz gönderilmez; kendiliğinden denetimi Ayarlar'dan kapatabilirsiniz.</p>
   </details>
   <details><summary>Yeni sürümü nasıl kurarım? Kayıtlarım silinir mi?</summary>
-    <p>Yeni sürüm çıktığında uygulama açılışta size bildirir; dilerseniz Ayarlar › <b>Güncellemeleri denetle</b>'ye de basabilirsiniz. Yeni sürüm varsa bu sayfadan yeni kurulum dosyasını indirip eskisinin üzerine kurun. Şifreniz, uzlaştırmacı bilgileriniz ve kayıtlı dosyalarınız silinmez.</p>
+    <p>Yeni sürüm çıktığında uygulama açılışta size bildirir; dilerseniz Ayarlar › <b>Güncellemeleri denetle</b>'ye de basabilirsiniz. Microsoft Store'dan kurduysanız güncelleme Store üzerinden gelir. Kurulum dosyasıyla kurduysanız bu sayfadan yeni kurulum dosyasını indirip eskisinin üzerine kurun. Şifreniz, uzlaştırmacı bilgileriniz ve kayıtlı dosyalarınız silinmez.</p>
   </details>
   <details><summary>İndirdiğim dosyanın değiştirilmediğini nasıl anlarım?</summary>
-    <p>Uygulamayı yalnızca bu sayfadan indirin. Dosyanın SHA-256 değeri aşağıdakiyle aynı olmalıdır (Windows'ta PowerShell: <code>Get-FileHash dosya</code>, Mac'te Terminal: <code>shasum -a 256 dosya</code>).</p>
+    <p>Uygulamayı yalnızca bu sayfadan veya Microsoft Store'dan indirin. İndirdiğiniz kurulum dosyasının SHA-256 değeri aşağıdakiyle aynı olmalıdır (Windows'ta PowerShell: <code>Get-FileHash dosya</code>, Mac'te Terminal: <code>shasum -a 256 dosya</code>).</p>
     <ul style="font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;word-break:break-all">
       <li>Windows (.exe): 1b33b1d7a10b8f8de7b8dcdd402bca569496bb3e664d9af17939d9990bd89821</li>
       <li>Windows 7 / 8 (Windows7-x64.exe): c3e69f35e7e142dd3d3ed230c5ebbb07efeeddf86f9af990bd5bc32a31fd91eb</li>
