@@ -9,11 +9,12 @@ bilgisayarınızdan dışarı çıkmaz.
 
 1) HANGİ DOSYAYI KURACAĞIM?
 ---------------------------
-Windows 10 / 11 ........................... Uzlastirma-Evrak-Hazirlama-1.0.1-x64.exe
-Windows 7 / 8 (64 bit) .................... Uzlastirma-Evrak-Hazirlama-1.0.1-Windows7-x64.exe
-Mac (Apple M1/M2/M3/M4 işlemcili) ......... Uzlastirma-Evrak-Hazirlama-1.0.1-arm64.dmg
-Mac (Intel işlemcili, eski modeller) ...... Uzlastirma-Evrak-Hazirlama-1.0.1-x64.dmg
+Windows 10 / 11 ........................... Uzlastirma-Evrak-Hazirlama-1.0.2-x64.exe
+Windows 7 / 8 (64 bit) .................... Uzlastirma-Evrak-Hazirlama-1.0.2-Windows7-x64.exe
+Mac (Apple M1/M2/M3/M4 işlemcili) ......... Uzlastirma-Evrak-Hazirlama-1.0.2-arm64.dmg
+Mac (Intel işlemcili, eski modeller) ...... Uzlastirma-Evrak-Hazirlama-1.0.2-x64.dmg
 
+Mac sürümleri macOS 13 (Ventura) ve üzerinde çalışır.
 Mac'inizin işlemcisini öğrenmek için: sol üstteki Elma menüsü › Bu Mac Hakkında.
 "Yonga" satırında "Apple M…" yazıyorsa arm64, "İşlemci … Intel" yazıyorsa x64 dosyasını kurun.
 
@@ -87,6 +88,10 @@ Masaüstünde UZLAŞTIRMA klasörü yoksa uygulama ilk açılışta kendisi olu�
 "Tüm evrakı indir" ile indirilen evraklar, bu klasörün içinde Uzlaştırma No'yla
 adlandırılmış bir alt klasöre kaydedilir. Tebligat talebi ve süre uzatım talebi
 UYAP'a yüklenebilmesi için UDF olarak iner.
+
+Klasörü değiştirmek için: Ayarlar › Evrakların kaydedileceği klasör › Klasör seç.
+İndirilen belgeler şifresizdir. Masaüstünüz OneDrive veya iCloud ile eşitleniyorsa
+belgeler internete yüklenebilir; uygulama böyle bir klasörü fark ederse sizi uyarır.
 
 
 7) GÜVENLİK

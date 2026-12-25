@@ -57,7 +57,7 @@
 <h2>3. Uygulamanın bilgisayardaki işleyişi (bilgi amaçlı)</h2>
 <ul>
 <li><b>Kayıtlar:</b> Dosya ve uzlaştırmacı bilgileri, Kullanıcının belirlediği şifreden türetilen anahtarla (PBKDF2) AES-256-GCM yöntemiyle şifrelenerek Uygulamanın bilgisayardaki kendi klasöründe ve tarayıcı deposunda saklanır.</li>
-<li><b>Hazırlanan belgeler:</b> Kullanıcının Masaüstündeki UZLAŞTIRMA › Uzlaştırma Evrakları klasörüne şifresiz olarak kaydedilir; bu dosyaların korunması ve silinmesi Kullanıcıya aittir.</li>
+<li><b>Hazırlanan belgeler:</b> Kullanıcının Masaüstündeki UZLAŞTIRMA › Uzlaştırma Evrakları klasörüne veya Kullanıcının Uygulamada seçtiği başka bir klasöre şifresiz olarak kaydedilir; bu dosyaların korunması ve silinmesi Kullanıcıya aittir. Bu klasör Kullanıcının bilgisayarındaki bir bulut hizmetiyle (OneDrive, iCloud vb.) eşitleniyorsa belgeler, Uygulamadan bağımsız olarak o hizmete yüklenebilir. Uygulama böyle bir klasörü fark ederse Kullanıcıyı uyarır; ancak her bulut hizmetini tanıyamayabilir.</li>
 <li><b>Evrak okuma:</b> Taranmış evraklardaki yazı tanıma işlemi dahil bütün okuma işlemleri bilgisayarda yapılır; evrak hiçbir yere gönderilmez.</li>
 <li><b>Diğer:</b> Pencere boyutu, sözleşme onayının tarihi ve metin sürümü gibi teknik bilgiler de yalnızca bilgisayarda tutulur.</li>
 <li><b>İnternet ve güncelleme denetimi:</b> Uygulama yalnızca yeni sürüm olup olmadığını öğrenmek için internete bağlanır. Bu denetim, Uygulama açıldığında günde en çok bir kez kendiliğinden ve Kullanıcı "Güncellemeleri denetle" düğmesine bastığında yapılır; her ikisinde de yalnızca internet sayfasındaki herkese açık sürüm bilgisi dosyası okunur. Bu istekle Kullanıcıya, taraflara veya dosyalara ait hiçbir bilgi gönderilmez; Uygulamaya özgü bir kimlik, kullanıcı adı veya cihaz bilgisi eklenmez. Kendiliğinden yapılan denetim Ayarlar › Güncelleme bölümünden kapatılabilir. Microsoft Store sürümünde bu denetim yapılmaz; güncellemeler Microsoft Store tarafından sağlanır.</li>
@@ -91,7 +91,7 @@
 </ul>
 <h2>7. Saklama ve imha</h2>
 <p>7.1. Geliştiricinin işlediği yazışmalar, iletişimin amacı gerçekleştikten sonra olası uyuşmazlıklar bakımından genel zamanaşımı süresi boyunca, bir uyuşmazlık varsa uyuşmazlık kesin olarak sonuçlanıncaya kadar saklanır; bu sürelerin sonunda silinir, yok edilir veya anonim hâle getirilir.</p>
-<p>7.2. Uygulamaya girilen veriler Kullanıcının kontrolündedir. Kullanıcı bu verileri Uygulamadaki silme işlemleriyle, "Şifremi unuttum" ile sıfırlayarak veya Uygulamayı ve Masaüstündeki belgeleri silerek kendisi yok eder. Geliştiricinin bu verileri silme veya kurtarma imkânı yoktur.</p>
+<p>7.2. Uygulamaya girilen veriler Kullanıcının kontrolündedir. Kullanıcı bu verileri Uygulamadaki silme işlemleriyle, "Şifremi unuttum" ile sıfırlayarak veya Uygulamayı ve Masaüstündeki ya da seçtiği klasördeki belgeleri silerek kendisi yok eder. Geliştiricinin bu verileri silme veya kurtarma imkânı yoktur.</p>
 <h2>8. Veri güvenliği</h2>
 <p>Geliştirici, kendisine ulaşan kişisel verilerin hukuka aykırı olarak işlenmesini ve bunlara hukuka aykırı olarak erişilmesini önlemek ve muhafazasını sağlamak için makul teknik ve idari tedbirleri alır. İnternet üzerinden yapılan iletişimin tamamen güvenli olduğu garanti edilemez.</p>
 <h2>9. İlgili kişinin hakları</h2>

@@ -1,5 +1,5 @@
 {
-  "surum": "1.0.1",
-  "tarih": "2026-12-22",
-  "not": "Olumlu sonuçlanan dosyalar için üst yazı, üst yazıda isteğe bağlı masraf talebi, belgelere imza görseli ekleme, teklif formunda soruşturma ve uzlaştırma numarası ile daha geniş imza yerleri eklendi."
+  "surum": "1.0.2",
+  "tarih": "2026-12-25",
+  "not": "Evrakların kaydedileceği klasör seçilebiliyor; klasör OneDrive veya iCloud ile eşitleniyorsa uyarı gösteriliyor. Uygulama örnek dosya yerine boş dosyayla açılıyor. Güvenlik altyapısı yenilendi. Mac sürümü macOS 13 ve üzerini gerektirir."
 }
